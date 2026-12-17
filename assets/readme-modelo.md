@@ -1,6 +1,5 @@
 <!--
-Modelo do README de todo produto feito com a skill produto-por-referencia, no formato do tutorial do Prospect
-(github.com/0x21m/linkedin-prospect-mapper).
+Modelo do README de todo produto feito com a skill produto-por-referencia: um tutorial passo a passo, com prints.
 
 Escreva para quem nunca usou IA nem programou, como quem passa a ferramenta a um colega de trabalho:
 - frases curtas, na segunda pessoa ("você");

@@ -1,6 +1,6 @@
 # Básico profissional
 
-O que separa uma ferramenta de uso diário de um protótipo bonito. Saiu dos erros que a dona do app Prospect achou usando o app no celular:
+O que separa uma ferramenta de uso diário de um protótipo bonito. Saiu de erros reais, achados usando apps de verdade no celular. Por exemplo:
 - um campo dava zoom no iPhone;
 - apagar uma pessoa não pedia confirmação, não tinha Desfazer e não mostrava o que aconteceu.
 

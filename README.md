@@ -20,9 +20,28 @@ Quando você quiser, o Claude também ajuda nos passos seguintes, explicando cad
 
 > Os nomes, empresas e números das imagens são inventados.
 
-### Esses exemplos saíram de pedidos de uma ou duas frases
+## Sumário
 
-Nenhum deles teve print, imagem, arquivo ou briefing anexado. Foi só o texto abaixo, escrito como qualquer pessoa escreveria, e o Claude fez o resto sozinho:
+- [Exemplos: pedidos de uma frase, tela por tela](#exemplos-pedidos-de-uma-frase-tela-por-tela)
+- [O que a skill acrescenta ao design](#o-que-a-skill-acrescenta-ao-design)
+
+1. [O que vem neste pacote](#1-o-que-vem-neste-pacote)
+2. [Preparar o ambiente](#2-preparar-o-ambiente)
+3. [Instalar a skill no Claude](#3-instalar-a-skill-no-claude)
+4. [Tutorial: seu primeiro produto](#4-tutorial-seu-primeiro-produto)
+5. [O ciclo do produto: o que vem depois](#5-o-ciclo-do-produto-o-que-vem-depois)
+6. [Colocar em uso: onde o app mora e onde ficam os dados](#6-colocar-em-uso-onde-o-app-mora-e-onde-ficam-os-dados)
+7. [Integrar outras ferramentas](#7-integrar-outras-ferramentas)
+8. [Compartilhar](#8-compartilhar)
+9. [Como pedir bem](#9-como-pedir-bem)
+10. [O que a IA faz sozinha e o que fica com você](#10-o-que-a-ia-faz-sozinha-e-o-que-fica-com-você)
+11. [Problemas comuns](#11-problemas-comuns)
+12. [Para quem quer mexer na skill](#12-para-quem-quer-mexer-na-skill)
+13. [Palavras que você vai ouvir](#13-palavras-que-você-vai-ouvir)
+
+## Exemplos: pedidos de uma frase, tela por tela
+
+Os três produtos deste guia saíram de pedidos de uma ou duas frases. Nenhum deles teve print, imagem, arquivo ou briefing anexado. Foi só o texto abaixo, escrito como qualquer pessoa escreveria, e o Claude fez o resto sozinho:
 
 | Exemplo | O pedido, exatamente como foi enviado | Tempo |
 | --- | --- | --- |
@@ -40,21 +59,94 @@ Os exemplos foram feitos com o **Claude Opus 5.5**, com esforço de raciocínio 
 
 **Agora imagine com as suas referências.** Se um pedido de uma linha já chega aqui, um pedido que diga a finalidade exata, traga prints de apps de que você gosta, o seu logo, fotos e os seus textos chega muito mais longe: o produto sai com a sua cara. Não precisa exagerar nos detalhes. Diga o que importa e deixe a IA trabalhar (seção 9).
 
-## Sumário
+### App da clínica
 
-1. [O que vem neste pacote](#1-o-que-vem-neste-pacote)
-2. [Preparar o ambiente](#2-preparar-o-ambiente)
-3. [Instalar a skill no Claude](#3-instalar-a-skill-no-claude)
-4. [Tutorial: seu primeiro produto](#4-tutorial-seu-primeiro-produto)
-5. [O ciclo do produto: o que vem depois](#5-o-ciclo-do-produto-o-que-vem-depois)
-6. [Colocar em uso: onde o app mora e onde ficam os dados](#6-colocar-em-uso-onde-o-app-mora-e-onde-ficam-os-dados)
-7. [Integrar outras ferramentas](#7-integrar-outras-ferramentas)
-8. [Compartilhar](#8-compartilhar)
-9. [Como pedir bem](#9-como-pedir-bem)
-10. [O que a IA faz sozinha e o que fica com você](#10-o-que-a-ia-faz-sozinha-e-o-que-fica-com-você)
-11. [Problemas comuns](#11-problemas-comuns)
-12. [Para quem quer mexer na skill](#12-para-quem-quer-mexer-na-skill)
-13. [Palavras que você vai ouvir](#13-palavras-que-você-vai-ouvir)
+<p>
+  <img src="docs/prints/clinica-novo-atendimento-celular.png" width="190" alt="Novo atendimento numa gaveta, com profissional, serviço, dia e horário">
+  <img src="docs/prints/clinica-detalhe-celular.png" width="190" alt="Detalhe de um atendimento, com lembrete pelo WhatsApp e histórico">
+  <img src="docs/prints/clinica-ficha-cliente-celular.png" width="190" alt="Ficha da cliente, com contatos, observações e pacotes">
+  <img src="docs/prints/clinica-tema-escuro-celular.png" width="190" alt="Agenda do dia no tema escuro">
+</p>
+<p>
+  <img src="docs/prints/clinica-agenda-computador.png" width="760" alt="Agenda do dia no computador, uma coluna por profissional">
+</p>
+
+<details>
+<summary><b>Ver a página inteira</b> (tela Hoje, no celular e no computador)</summary>
+
+<p>
+  <img src="docs/prints/clinica-pagina-inteira-celular.jpg" width="280" alt="App da clínica: página inteira no celular">
+  <img src="docs/prints/clinica-pagina-inteira-computador.jpg" width="680" alt="App da clínica: página inteira no computador">
+</p>
+</details>
+
+### App de estoque
+
+<p>
+  <img src="docs/prints/estoque-produtos-celular.png" width="190" alt="Lista de peças com busca, filtros e estoque por tamanho">
+  <img src="docs/prints/estoque-produto-celular.png" width="190" alt="Peça aberta, com ilustração, preço, margem e estoque por tamanho e cor">
+  <img src="docs/prints/estoque-desfazer-celular.png" width="190" alt="Venda registrada, com o aviso e o botão Desfazer">
+  <img src="docs/prints/estoque-selecao-em-massa-celular.png" width="190" alt="Seleção de várias peças com ações em massa">
+</p>
+<p>
+  <img src="docs/prints/estoque-lista-e-detalhe-computador.png" width="760" alt="Lista e detalhe lado a lado no computador">
+</p>
+
+<details>
+<summary><b>Ver a página inteira</b> (tela Início, no celular e no computador)</summary>
+
+<p>
+  <img src="docs/prints/estoque-pagina-inteira-celular.jpg" width="280" alt="App de estoque: página inteira no celular">
+  <img src="docs/prints/estoque-pagina-inteira-computador.jpg" width="680" alt="App de estoque: página inteira no computador">
+</p>
+</details>
+
+### Página de vendas
+
+<p>
+  <img src="docs/prints/landing-topo-celular.png" width="190" alt="Topo da página de vendas no celular">
+  <img src="docs/prints/landing-sourcing-celular.png" width="190" alt="Seção de um módulo, com o mockup do produto">
+  <img src="docs/prints/landing-depoimentos-celular.png" width="190" alt="Depoimentos de alunos">
+  <img src="docs/prints/landing-precos-celular.png" width="190" alt="Planos e preços">
+</p>
+<p>
+  <img src="docs/prints/landing-precos-computador.png" width="760" alt="Planos e preços no computador">
+</p>
+
+<details>
+<summary><b>Ver a página inteira</b> (a página toda, no celular e no computador)</summary>
+
+<p>
+  <img src="docs/prints/landing-pagina-inteira-celular.jpg" width="280" alt="Página de vendas: página inteira no celular">
+  <img src="docs/prints/landing-pagina-inteira-computador.jpg" width="680" alt="Página de vendas: página inteira no computador">
+</p>
+</details>
+
+## O que a skill acrescenta ao design
+
+Pedir um app a uma IA, sem método, costuma dar uma tela que impressiona no primeiro olhar e não aguenta o uso: desenhada do zero, sem padrão por trás, frágil no celular e sem as proteções de um produto de verdade. A skill troca o improviso por um processo de design de produto:
+
+| Aspecto | Construção comum com IA | Com a skill |
+| --- | --- | --- |
+| **Ponto de partida** | Layout inventado na hora, com a cara genérica de "feito por IA" | Uma base real e uma tela de referência de app ou site de verdade para cada tela (Mobbin e 21st), cada uma com uma ficha do que ela vira na entrega |
+| **Componentes** | Botões, menus e diálogos escritos à mão, cada um de um jeito | Componentes do shadcn/ui sobre o Radix, com teclado, foco e leitor de tela resolvidos. A ordem de busca é sempre o projeto, depois o shadcn, depois o 21st; à mão só com motivo escrito |
+| **Sistema visual** | Cores e tamanhos espalhados pelo código | Tokens de cor, tipografia, raio e espaçamento num lugar só, tema claro e escuro, cor de destaque própria e um `DESIGN.md` que as revisões consultam |
+| **Navegação** | Uma página que cresce, sem endereço por tela | Moldura de app: menu lateral no computador, e no celular um dock de 3 a 5 destinos e um menu em gaveta. Barra de ferramentas por tela e busca com Ctrl K. Cada tela tem endereço próprio: voltar, recarregar e link direto funcionam |
+| **Estados** | Só a tela cheia, como no exemplo | Em toda tela: carregando (esqueleto), vazio dizendo o próximo passo, erro dizendo o que fazer e cheio. Em todo botão: normal, hover, pressionado, desabilitado e carregando |
+| **Segurança de interação** | Apagar apaga, sem volta | Confirmação que repete o verbo ("Apagar 3 peças?"), aviso com Desfazer, lixeira com restaurar, histórico do que mudou (de → para) e seleção em massa com as mesmas proteções |
+| **Celular de verdade** | Layout de computador espremido | Campos de 16 px (sem zoom no iPhone), alvos de toque de 44 px, `100dvh`, áreas seguras e toque sem atraso. As gavetas sobem de baixo, com alça, arrasto e mola |
+| **Movimento** | Nenhum, ou animação demais | Transições de 150 a 300 ms com saída suave, só `transform` e `opacity`, entradas em sequência, menus que nascem do botão e respeito a "reduzir movimento" |
+| **Conteúdo** | "Lorem ipsum", "Produto 1", "[seu texto aqui]" | Conteúdo do nicho com cara de real: nomes, números coerentes entre si, datas próximas e preços em reais. Logos reais de empresas e ferramentas, fotos, artes no estilo da base e textos de interface escritos como produto |
+| **Acabamento** | Termina onde a função termina | Ícone do app, imagem de compartilhamento e cor da barra do celular. Um aviso amigável no lugar da tela branca. Na landing: cabeçalho fixo, faixa de logos, mockup do produto e rodapé completo |
+| **Revisão** | "Parece bom" | Testes, QA automático em todas as telas (rolagem para o lado, imagem quebrada, texto de preenchimento, botão sem nome) e casos extremos (nome enorme, 500 itens, emoji). As skills de crítica de design, acessibilidade e diretrizes de interface rodam, e o que for "quebra", "confunde" ou "feio" é corrigido antes da entrega |
+| **Prestação de contas** | "Pronto!" | Prints no celular e no computador, em tema claro e escuro, e um relatório com números: buscas, componentes, itens conferidos, testes e o que cada revisão achou |
+
+**Nos testes,** o mesmo pedido foi feito ao Claude com e sem a skill:
+- **Critérios de qualidade:** com a skill, os três produtos passaram em 29 de 29; sem ela, em 6 de 29.
+- **Componentes:** sem a skill, nenhum dos três usou componentes prontos, e tudo foi escrito à mão. Com ela, foram de 5 a 27 componentes do shadcn/ui por produto.
+- **Prints conferidos:** de 27 a 44 por produto com a skill, contra 9 a 16 sem ela.
+
+Os critérios medem justamente o que o método pede: leia a diferença como o que a IA sozinha deixa de fazer.
 
 ## 1. O que vem neste pacote
 
@@ -199,7 +291,7 @@ Para a nuvem, o Claude faz quatro perguntas simples e recomenda um caminho:
 - se há dado sensível.
 
 Os dois caminhos mais comuns:
-- **Cloudflare:** hospeda o app e guarda os dados num lugar só. Você e um time de até 50 pessoas entram com um código no e-mail, sem senha. É grátis e não pausa. É o caminho do [Prospect](https://github.com/0x21m/linkedin-prospect-mapper), um app feito com este método.
+- **Cloudflare:** hospeda o app e guarda os dados num lugar só. Você e um time de até 50 pessoas entram com um código no e-mail, sem senha. É grátis e não pausa. Os dados ficam num banco D1 que só o servidor do app alcança.
 - **Supabase:** um banco Postgres com login de usuários pronto, para apps em que cada cliente tem a sua conta e os seus dados. O site fica no Cloudflare ou noutra hospedagem. É grátis, mas pausa se ficar uma semana sem uso.
 
 > **"Qual é mais seguro?"** Nenhum por natureza:
@@ -302,13 +394,14 @@ O kit foi testado num projeto novo, com tipos, testes, build, lint, QA e prints.
 
 ### Como esta skill foi feita
 
-Ela nasceu do [Prospect](https://github.com/0x21m/linkedin-prospect-mapper), uma ferramenta de trabalho feita conversando com o Claude por quem não é programador. O caminho que funcionou ali virou método:
-1. partir de uma referência;
-2. construir com componentes prontos;
-3. conferir tudo com prints;
-4. deixar um tutorial para quem vem depois.
+A skill organiza num método o que funciona ao construir com IA:
+- **Referências reais em vez de tela em branco:** apps e sites de verdade dão a estrutura de cada tela.
+- **Componentes prontos** (shadcn e 21st), sobre uma pilha que a IA conhece bem: React, Vite, TypeScript e Tailwind.
+- **Uma camada de dados única:** o armazenamento troca (navegador, artefato, D1 ou Postgres) sem mexer nas telas.
+- **Conferência automática:** testes, um QA que percorre todas as telas e prints no celular e no computador.
+- **Tutorial:** tudo documentado, para outra pessoa usar e repetir.
 
-Cada versão da skill foi testada contra o Claude sem a skill, com o mesmo pedido, e ajustada a partir do que faltou.
+Cada versão foi testada contra o Claude sem a skill, com o mesmo pedido, e ajustada a partir do que faltou.
 
 ## 13. Palavras que você vai ouvir
 

@@ -62,7 +62,7 @@ Cada linha é um passo de `revisao.md`. Rode a primeira escolha de verdade e ano
 | **Abrir e conferir o artefato** | Navegador do app (só olhar e navegar) | Pedir à pessoa um print da tela, se não abrir. |
 | **Configuração do Cloudflare** | Skill `cloudflare:wrangler` | O `wrangler.jsonc` de `entrega.md`, conferido com `npx wrangler deploy --dry-run`. |
 | **Mandar prints e arquivos** | A ferramenta de envio de arquivos da sessão | O caminho completo de cada arquivo na mensagem. |
-| **README em formato de tutorial** | `assets/readme-modelo.md`, com os prints de `npm run prints` | O README do Prospect (github.com/0x21m/linkedin-prospect-mapper) como exemplo. |
+| **README em formato de tutorial** | `assets/readme-modelo.md`, com os prints de `npm run prints` | As seções do modelo, conferidas por alguém que nunca viu o projeto. |
 
 ## Fases 3 a 5: colocar em uso, integrar e compartilhar
 

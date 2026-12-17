@@ -21,7 +21,7 @@ Recomende um caminho e mostre a tabela do Cloudflare e do Supabase de `bancos.md
 
 ## 2. As três formas, sempre
 
-Todo produto fica documentado para rodar em três formas, como no tutorial do Prospect: artefato, computador e nuvem. Isso vale mesmo quando a pessoa escolhe só uma. Assim, quem recebe a ferramenta escolhe a sua.
+Todo produto fica documentado para rodar em três formas: artefato, computador e nuvem. Isso vale mesmo quando a pessoa escolhe só uma. Assim, quem recebe a ferramenta escolhe a sua.
 
 ## 3. Preparar o ambiente
 
@@ -40,12 +40,14 @@ Confira você o que der e peça à pessoa só o resto:
   - `assets/nuvem/postgres.sql` para o Supabase;
   - `assets/nuvem/d1.sql` para o Cloudflare.
 - **Teste antes de qualquer conta:** os mesmos testes da camada de dados, no PGlite (caminho Postgres) ou no `wrangler dev` com o D1 local.
-- **Escolha de build:** o build da nuvem usa a camada da nuvem. O desenvolvimento e o artefato continuam como estão, como no Prospect (`VITE_BACKEND`).
-- **Exemplo completo do caminho Cloudflare:** o Prospect (github.com/0x21m/linkedin-prospect-mapper):
-  - `app/worker/index.ts`: o servidor e a API;
-  - `app/worker/access.ts`: a conferência do login;
-  - `app/src/lib/repo-cloud.ts`: o app falando com a API;
-  - `app/migrations/`: o banco.
+- **Escolha de build:** o build da nuvem usa a camada da nuvem; o desenvolvimento e o artefato continuam como estão. Uma variável de build decide, por exemplo `VITE_BACKEND=cloud` num `.env.cloud`, lida em `import.meta.env` e usada por `vite build --mode cloud`.
+- **As peças do caminho Cloudflare:**
+  - **`worker/index.ts`:** um Worker só entrega os arquivos de `dist/` e responde em `/api/*`. As rotas são listar, gravar, alterar e apagar itens por coleção, mais `GET /api/rev`. Ele aceita só as coleções conhecidas.
+  - **Conferência do login, no próprio Worker:** valide o token do Access (`Cf-Access-Jwt-Assertion`) com o `jose`. Use as chaves de `https://<time>.cloudflareaccess.com/cdn-cgi/access/certs` e confira o emissor e o `aud` da aplicação. Sem token válido, responda 403.
+  - **Contador de versão:** toda escrita soma 1 em `meta.rev`, na mesma `batch` da escrita.
+  - **No app:** releia quando o `rev` mudar. Consulte a cada 15 s com a aba visível, e também ao voltar para a aba (`visibilitychange` e `focus`). O que a própria pessoa faz aparece na hora.
+  - **Alterar um item:** junte os campos no código. O `json_patch` do SQLite apaga campos `null`, como o `apagado_em` ao restaurar.
+  - **`migrations/`:** o esquema de `assets/nuvem/d1.sql`, aplicado com `wrangler d1 migrations apply`.
 
 ## 5. Publicar e conferir
 

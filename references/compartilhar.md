@@ -35,7 +35,7 @@ O produto vira um pacote que outra pessoa usa e repete sem precisar de quem o fe
    - o README abre com as imagens;
    - os links internos funcionam;
    - os comandos do tutorial rodam numa pasta nova, baixada do GitHub.
-6. **Release, quando há algo pronto para baixar:** o app compilado, ou o `.skill`, quando o produto também é uma skill, como o Prospect.
+6. **Release, quando há algo pronto para baixar:** o app compilado, ou o `.skill`, quando o produto também é uma skill.
 
 ## Para quem recebe
 

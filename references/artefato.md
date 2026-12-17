@@ -1,6 +1,6 @@
 # Mostrar a versão como artefato do Claude
 
-O artefato é a forma mais rápida de a pessoa navegar no app, inclusive pelo celular, sem instalar nada. Ele roda num ambiente mais fechado que um site comum. Estas armadilhas deixaram a tela em branco no app Prospect, onde este método nasceu.
+O artefato é a forma mais rápida de a pessoa navegar no app, inclusive pelo celular, sem instalar nada. Ele roda num ambiente mais fechado que um site comum. Cada armadilha abaixo deixa a tela em branco no artefato, e todas já aconteceram na prática.
 
 ## Antes de criar
 

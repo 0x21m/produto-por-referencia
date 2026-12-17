@@ -26,7 +26,7 @@ Use esta página para explicar à pessoa, com as palavras dela, onde os dados v�
 | **Login** | O Access, por código no e-mail, para você e um time de até 50 pessoas. Contas para o público, você monta no Worker | Pronto: e-mail, link mágico, Google e outros, até 50 mil usuários ativos por mês no grátis |
 | **"Cada um só vê o que é seu"** | Você escreve no código do Worker ("só devolve os itens deste usuário") | Regras dentro do próprio banco: "cada pessoa só vê as próprias linhas" |
 | **O erro mais comum** | Esquecer de conferir o usuário numa rota do Worker | Esquecer o RLS numa tabela: com a chave pública, qualquer pessoa lê e muda a tabela inteira. Uma tabela criada por SQL vem sem RLS até você ligar |
-| **Tempo real** | Não vem pronto. O app confere de tempos em tempos (o Prospect, a cada 15 s) | Vem pronto |
+| **Tempo real** | Não vem pronto. O app confere de tempos em tempos, por exemplo a cada 15 s, um contador de versão | Vem pronto |
 | **Plano grátis** | 100 mil acessos por dia, 5 GB de banco no total, 5 milhões de linhas lidas e 100 mil escritas por dia, 10 bancos. Não pausa | 2 projetos, 500 MB de banco por projeto, 1 GB de arquivos. **Pausa** o projeto depois de uma semana com pouco uso (volta pelo painel) |
 | **Backup** | O D1 volta a um momento anterior (Time Travel); o app tem o seu próprio backup | No grátis, não há backup para baixar: use o backup do app |
 | **Levar para outro lugar** | Exporta SQLite | É Postgres padrão: vai para qualquer Postgres (Neon, um servidor próprio) |

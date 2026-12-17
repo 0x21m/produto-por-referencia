@@ -131,7 +131,7 @@ A base pode ser:
 - um componente colado, que você instala e adapta ao assunto;
 - um rascunho ou um artefato.
 
-Qualquer coisa concreta serve, até de outro assunto: no app Prospect, uma caixa de e-mail virou uma lista de candidatos.
+Qualquer coisa concreta serve, até de outro assunto: uma caixa de e-mail pode virar uma lista de candidatos, e uma agenda, um quadro de produção.
 
 **Com base:** guarde prints em `referencias/`. Se ela é um site que o 21st tem nas seções de sites reais, baixe também a fonte de cada seção, que traz logos, artes e movimento (`references/pesquisa.md`). O **inventário** em `referencias/base.md` tem uma linha por item, e cada linha diz o que o item vira na entrega:
 - cada seção ou tela;
