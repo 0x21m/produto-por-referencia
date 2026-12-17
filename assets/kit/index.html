@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Produto</title>
+    <meta name="description" content="Uma frase que diz o que o produto faz e para quem." />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Produto" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta property="og:title" content="Produto" />
+    <meta property="og:description" content="Uma frase que diz o que o produto faz e para quem." />
+    <meta property="og:image" content="./og.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Se o app não desenhar (erro ou 8 s sem resposta), mostra um aviso em vez de tela branca.
+      ;(function () {
+        function aviso(detalhe) {
+          if (window.__appOk || document.getElementById('erro-de-abertura')) return
+          var d = document.createElement('div')
+          d.id = 'erro-de-abertura'
+          d.style.cssText = 'position:fixed;inset:0;display:grid;place-items:center;padding:24px;font:16px/1.5 system-ui,sans-serif;background:#fff;color:#111;text-align:center'
+          d.innerHTML = '<div style="max-width:420px"><p style="font-weight:600;font-size:18px">O app não abriu</p><p>Recarregue a página. Se continuar assim, mande um print desta tela para quem fez o app.</p><p style="color:#666;font-size:13px;word-break:break-word"></p></div>'
+          d.querySelector('p:last-child').textContent = detalhe || ''
+          document.body.appendChild(d)
+        }
+        addEventListener('error', function (e) { aviso(e.message) })
+        addEventListener('unhandledrejection', function (e) { aviso(String(e.reason)) })
+        setTimeout(function () { aviso('Demorou demais para abrir.') }, 8000)
+      })()
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

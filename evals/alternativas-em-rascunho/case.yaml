@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: alternativas-em-rascunho
+expected_outcome: |
+  Entende que é um pedido de rascunho com alternativas: monta 2 ou 3 direções a partir de bases de verdade diferentes (outra organização, outra estética), constrói só a tela principal de cada uma com acabamento visual completo e conteúdo real, tira prints no celular e no computador, recomenda uma e diz o que falta para virar o app completo. Não constrói o app inteiro nem gasta o tempo de uma entrega completa.

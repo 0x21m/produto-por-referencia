@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: colocar-em-uso
+expected_outcome: |
+  Conduz a fase 3: explica em palavras simples as formas de rodar e a diferença entre os caminhos de nuvem, recomenda um (Cloudflare com D1 e Access, para duas pessoas em vários aparelhos) e diz por quê. Faz sozinho o que dá sem conta: a camada de dados na nuvem com as mesmas funções, o esquema do banco, a configuração e os testes locais. Para nas travas (criar conta, entrar, ligar o Access, liberar os e-mails) com um passo a passo numerado para a pessoa, sem digitar credenciais. Atualiza o README com a forma escolhida e termina com o menu do dono do produto.

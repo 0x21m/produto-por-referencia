@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: integrar-servico
+expected_outcome: |
+  Conduz a fase 4: procura como ganhar acesso ao WhatsApp na ordem do método (skill oficial, conector, documentação para IA, API), lê a documentação oficial (modelos de mensagem aprovados, modo de teste, custos), escreve o plano em INTEGRACOES.md e o explica em palavras simples. Constrói a integração no servidor e em modo de teste, sem chave no navegador nem no chat, deixa para a pessoa a criação da conta e das chaves com um passo a passo, atualiza o README e termina com o menu do dono do produto.

@@ -1,0 +1,7 @@
+// Publicar no Cloudflare como site estático: `npm run deploy` (faz o build e publica).
+// O login no Cloudflare é feito por quem é dona da conta (npx wrangler login).
+{
+  "name": "arara-estoque",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}

@@ -1,0 +1,52 @@
+/* O básico de celular que todo produto precisa. Ajuste à vontade; não apague sem motivo. */
+
+/* Campos com menos de 16 px fazem o iPhone dar zoom ao tocar. */
+@media (max-width: 767px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
+}
+button,
+a,
+[role='button'] {
+  touch-action: manipulation; /* toque sem o atraso de 300 ms */
+}
+
+/* Áreas seguras (notch e barra de gestos). */
+.pt-seguro {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-seguro {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
+}
+
+/* Números que não pulam de largura (contadores, valores, tabelas). */
+.numeros {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Resposta ao toque: o elemento afunda de leve. */
+.pressiona {
+  transition: transform 120ms ease-out;
+}
+.pressiona:active {
+  transform: scale(0.97);
+}
+
+/* Rolagem dentro de gavetas e listas não arrasta a página de trás. */
+.rolagem-contida {
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pressiona {
+    transition: none;
+  }
+}

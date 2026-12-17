@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: base-por-app-conhecido
+expected_outcome: |
+  Usa a Agenda do Google como base e faz o inventário dela; busca telas de apps reais; monta o quadro com a escada; e entrega, sem parar para perguntar, um app React com shadcn que funciona (agenda, clientes, pacotes), com confirmação, Desfazer, lixeira e histórico, dados de exemplo com cara de real, o acabamento de app real, testes, prints e pronto para o Cloudflare.

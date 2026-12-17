@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: landing-a-partir-de-site
+expected_outcome: |
+  Faz o inventário da Linear (seções e recursos visuais) e entrega, sem parar para perguntar, uma landing completa com cara de real: mockup do produto em código, faixa de logos reais, artes no estilo da Linear, depoimentos e oferta preenchidos, com identidade própria do curso, o acabamento de site real, CONTEUDO.md do que trocar, prints e pronta para o Cloudflare.

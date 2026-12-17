@@ -1,0 +1,4 @@
+# O pacote é gerado do repositório (python empacotar.py): fica fora dele.
+*.skill
+node_modules/
+__pycache__/
