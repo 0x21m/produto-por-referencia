@@ -10,15 +10,7 @@ Quando você quiser, o Claude também ajuda nos passos seguintes, explicando cad
 
 É um método de trabalho com IA, escrito como uma skill. Você age como **dona ou dono do produto**: decide o que vem depois. O Claude faz o trabalho e ensina o caminho.
 
-<p>
-  <img src="docs/prints/clinica-agenda-celular.png" width="250" alt="Agenda de uma clínica de estética no celular">
-  <img src="docs/prints/estoque-gaveta-celular.png" width="250" alt="Registro de venda numa gaveta, num app de estoque de loja de roupas">
-</p>
-<p>
-  <img src="docs/prints/landing-topo-computador.png" width="760" alt="Topo da página de vendas de um curso">
-</p>
-
-> Os nomes, empresas e números das imagens são inventados.
+> Os nomes, empresas e números dos exemplos são inventados.
 
 ## Sumário
 
@@ -61,66 +53,27 @@ Os exemplos foram feitos com o **Claude Opus 5.5**, com esforço de raciocínio 
 
 ### App da clínica
 
-<p>
-  <img src="docs/prints/clinica-novo-atendimento-celular.png" width="190" alt="Novo atendimento numa gaveta, com profissional, serviço, dia e horário">
-  <img src="docs/prints/clinica-detalhe-celular.png" width="190" alt="Detalhe de um atendimento, com lembrete pelo WhatsApp e histórico">
-  <img src="docs/prints/clinica-ficha-cliente-celular.png" width="190" alt="Ficha da cliente, com contatos, observações e pacotes">
-  <img src="docs/prints/clinica-tema-escuro-celular.png" width="190" alt="Agenda do dia no tema escuro">
-</p>
-<p>
-  <img src="docs/prints/clinica-agenda-computador.png" width="760" alt="Agenda do dia no computador, uma coluna por profissional">
-</p>
-
-<details>
-<summary><b>Ver a página inteira</b> (tela Hoje, no celular e no computador)</summary>
-
-<p>
-  <img src="docs/prints/clinica-pagina-inteira-celular.jpg" width="280" alt="App da clínica: página inteira no celular">
-  <img src="docs/prints/clinica-pagina-inteira-computador.jpg" width="680" alt="App da clínica: página inteira no computador">
-</p>
-</details>
+- Novo atendimento numa gaveta, com profissional, serviço, dia e horário.
+- Detalhe de um atendimento, com lembrete pelo WhatsApp e histórico.
+- Ficha da cliente, com contatos, observações e pacotes.
+- Agenda do dia no tema escuro.
+- No computador: agenda do dia, uma coluna por profissional.
 
 ### App de estoque
 
-<p>
-  <img src="docs/prints/estoque-produtos-celular.png" width="190" alt="Lista de peças com busca, filtros e estoque por tamanho">
-  <img src="docs/prints/estoque-produto-celular.png" width="190" alt="Peça aberta, com ilustração, preço, margem e estoque por tamanho e cor">
-  <img src="docs/prints/estoque-desfazer-celular.png" width="190" alt="Venda registrada, com o aviso e o botão Desfazer">
-  <img src="docs/prints/estoque-selecao-em-massa-celular.png" width="190" alt="Seleção de várias peças com ações em massa">
-</p>
-<p>
-  <img src="docs/prints/estoque-lista-e-detalhe-computador.png" width="760" alt="Lista e detalhe lado a lado no computador">
-</p>
-
-<details>
-<summary><b>Ver a página inteira</b> (tela Início, no celular e no computador)</summary>
-
-<p>
-  <img src="docs/prints/estoque-pagina-inteira-celular.jpg" width="280" alt="App de estoque: página inteira no celular">
-  <img src="docs/prints/estoque-pagina-inteira-computador.jpg" width="680" alt="App de estoque: página inteira no computador">
-</p>
-</details>
+- Lista de peças com busca, filtros e estoque por tamanho.
+- Peça aberta, com ilustração, preço, margem e estoque por tamanho e cor.
+- Venda registrada, com o aviso e o botão Desfazer.
+- Seleção de várias peças com ações em massa.
+- No computador: lista e detalhe lado a lado.
 
 ### Página de vendas
 
-<p>
-  <img src="docs/prints/landing-topo-celular.png" width="190" alt="Topo da página de vendas no celular">
-  <img src="docs/prints/landing-sourcing-celular.png" width="190" alt="Seção de um módulo, com o mockup do produto">
-  <img src="docs/prints/landing-depoimentos-celular.png" width="190" alt="Depoimentos de alunos">
-  <img src="docs/prints/landing-precos-celular.png" width="190" alt="Planos e preços">
-</p>
-<p>
-  <img src="docs/prints/landing-precos-computador.png" width="760" alt="Planos e preços no computador">
-</p>
-
-<details>
-<summary><b>Ver a página inteira</b> (a página toda, no celular e no computador)</summary>
-
-<p>
-  <img src="docs/prints/landing-pagina-inteira-celular.jpg" width="280" alt="Página de vendas: página inteira no celular">
-  <img src="docs/prints/landing-pagina-inteira-computador.jpg" width="680" alt="Página de vendas: página inteira no computador">
-</p>
-</details>
+- Topo da página, com a chamada principal.
+- Seção de um módulo, com o mockup do produto.
+- Depoimentos de alunos.
+- Planos e preços.
+- No computador: planos e preços.
 
 ## O que a skill acrescenta ao design
 
@@ -254,10 +207,6 @@ git clone https://github.com/0x21m/produto-por-referencia ~/.claude/skills/produ
    - o **`CONTEUDO.md`**, a lista do que foi inventado (textos, logos, fotos) e onde trocar cada coisa.
 5. **Decida o próximo passo.** O Claude termina com um menu de 2 a 4 opções, cada uma com o que ganha e o que custa, e a recomendação dele. Você escolhe.
 
-<p>
-  <img src="docs/prints/clinica-hoje-computador.png" width="760" alt="Tela inicial do app da clínica no computador">
-</p>
-
 > **Quer só ver a cara antes?** Peça um **rascunho**: *"Faz um rascunho rápido."* Em uns 15 minutos sai a tela principal, com acabamento e prints. Peça **alternativas** para ver 2 ou 3 caras diferentes lado a lado.
 
 ## 5. O ciclo do produto: o que vem depois
@@ -381,12 +330,11 @@ assets/kit/       o kit inicial de app (React, Vite, Tailwind, shadcn), com test
 assets/nuvem/     o formato do banco para Postgres (Supabase) e D1 (Cloudflare), com um teste que roda sem conta
 assets/           os modelos de README e de CLAUDE.md dos projetos
 evals/            os casos de teste da skill
-docs/             as imagens deste guia (ficam fora do .skill)
 ```
 
 | Comando | O que faz |
 | --- | --- |
-| `python empacotar.py` | gera o `produto-por-referencia.skill` (sem `docs/` e `evals/`) |
+| `python empacotar.py` | gera o `produto-por-referencia.skill` (sem `evals/`) |
 | `npx skills add <fonte>` | instala as skills recomendadas (seção 2.4) |
 | `node assets/nuvem/testar.mjs` | confere os dois formatos de banco (precisa de `npm i -D @electric-sql/pglite`) |
 

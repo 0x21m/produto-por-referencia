@@ -1,5 +1,5 @@
 """Gera produto-por-referencia.skill com só o que o Claude usa: SKILL.md, references/ e assets/.
-Ficam fora: README.md, docs/ (imagens do guia), evals/, este script e node_modules.
+Ficam fora: README.md, evals/, este script e node_modules.
 Uso: python empacotar.py
 """
 import zipfile

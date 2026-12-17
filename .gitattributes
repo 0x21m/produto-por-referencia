@@ -1,5 +1,3 @@
 # Fim de linha LF em todo texto, igual no Windows e no Mac.
 * text=auto eol=lf
 *.png binary
-# As imagens do guia só servem no GitHub.
-docs/** export-ignore
